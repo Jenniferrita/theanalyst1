@@ -130,7 +130,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
   border-radius: 190px 190px 28px 28px; background: var(--accent-soft); z-index: 0;
 }
 .portrait img {
-  position: relative; z-index: 1; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%;
+  position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%;
   border-radius: 190px 190px 28px 28px; box-shadow: var(--shadow);
 }
 .portrait-tag {
